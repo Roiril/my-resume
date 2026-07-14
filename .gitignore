@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Claude Code ローカル資産（マシン固有・コミット対象外）
+.claude/settings.local.json
+.claude/worktrees/
